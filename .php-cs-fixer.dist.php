@@ -8,7 +8,8 @@ use PhpCsFixer\Finder;
 $finder = Finder::create()
     ->files()
     ->name(patterns: '*.php')
-    ->in(dirs: __DIR__ . '/src');
+    ->in(dirs: __DIR__ . '/src')
+    ->in(dirs: __DIR__ . '/tests');
 
 return new Config()
     ->setUsingCache(usingCache: true)

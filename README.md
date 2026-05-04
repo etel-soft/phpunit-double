@@ -1,3 +1,9 @@
+[![CI Status](https://github.com/etel-soft/phpunit-double/workflows/CI/badge.svg)](https://github.com/etel-soft/phpunit-double/actions)
+[![codecov](https://codecov.io/gh/etel-soft/phpunit-double/graph/badge.svg?token=2AAYH72EKG)](https://codecov.io/gh/etel-soft/phpunit-double)
+[![Latest Stable Version](http://poser.pugx.org/etel/phpunit-double/v)](https://packagist.org/packages/etel/phpunit-double)
+[![License](http://poser.pugx.org/etel/phpunit-double/license)](https://packagist.org/packages/etel/phpunit-double)
+[![PHP Version Require](http://poser.pugx.org/etel/phpunit-double/require/php)](https://packagist.org/packages/etel/phpunit-double)
+
 # Configurators for PHPUnit test doubles
 
 Provides double configurators with fluent interface support.
