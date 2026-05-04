@@ -28,5 +28,10 @@
         "psr-4": {
             "Etel\\PHPUnitDouble\\": "src"
         }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Etel\\PHPUnitDoubleTests\\": "tests"
+        }
     }
 }
